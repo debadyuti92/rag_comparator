@@ -1,0 +1,80 @@
+{
+  "agents.py": {
+    "mtime": 1796011674.222067,
+    "seen": 1796011917.587564,
+    "ast_hash": "ef81d0b8948e05f8b4cc66925327dd95",
+    "semantic_hash": "ef81d0b8948e05f8b4cc66925327dd95"
+  },
+  "app.py": {
+    "mtime": 1796011674.3476572,
+    "seen": 1796011917.5875785,
+    "ast_hash": "1917903381c221075c205cba2802c546",
+    "semantic_hash": "1917903381c221075c205cba2802c546"
+  },
+  "azure_store.py": {
+    "mtime": 1796011674.2890725,
+    "seen": 1796011917.5875924,
+    "ast_hash": "4caec5da657e44295720e7e4c6f41e82",
+    "semantic_hash": "4caec5da657e44295720e7e4c6f41e82"
+  },
+  "config.py": {
+    "mtime": 1796011673.9102805,
+    "seen": 1796011917.5875967,
+    "ast_hash": "ced184b360e76ea84956d401e05102ad",
+    "semantic_hash": "ced184b360e76ea84956d401e05102ad"
+  },
+  "hybrid_graph.py": {
+    "mtime": 1796011674.1480613,
+    "seen": 1796011917.587599,
+    "ast_hash": "12961c880f7a0f22db277170e43fa291",
+    "semantic_hash": "12961c880f7a0f22db277170e43fa291"
+  },
+  "ingestion.py": {
+    "mtime": 1796011673.9955814,
+    "seen": 1796011917.5876012,
+    "ast_hash": "a44413910443677ab2f19e8ca8f3dfdc",
+    "semantic_hash": "a44413910443677ab2f19e8ca8f3dfdc"
+  },
+  "knowledge_graph.py": {
+    "mtime": 1796011674.0742736,
+    "seen": 1796011917.5876038,
+    "ast_hash": "ef27345f8805c4ba5f9e153cbeb126d8",
+    "semantic_hash": "ef27345f8805c4ba5f9e153cbeb126d8"
+  },
+  "infra/resources.md": {
+    "mtime": 1796011383.0817006,
+    "seen": 1796011917.5876055,
+    "ast_hash": "c03997feca9ad8ec4a4b68357dcd08b5",
+    "semantic_hash": "c03997feca9ad8ec4a4b68357dcd08b5"
+  },
+  "obsidian_vault/00-Meta/CLAUDE.md": {
+    "mtime": 1796011652.7414083,
+    "seen": 1796011917.5876074,
+    "ast_hash": "afeb1c3a26476f46f95cd38ff781391b",
+    "semantic_hash": "afeb1c3a26476f46f95cd38ff781391b"
+  },
+  "obsidian_vault/01-Sprint/decisions.md": {
+    "mtime": 1796011652.8880754,
+    "seen": 1796011917.5876093,
+    "ast_hash": "ea2abfc2844228e32c0c9aa29732913b",
+    "semantic_hash": "ea2abfc2844228e32c0c9aa29732913b"
+  },
+  "obsidian_vault/02-Benchmarks/kpi_log.md": {
+    "mtime": 1796011652.9684556,
+    "seen": 1796011917.5876112,
+    "ast_hash": "49f20b8b919d193e05cb3e7c38b3f881",
+    "semantic_hash": "49f20b8b919d193e05cb3e7c38b3f881"
+  },
+  "requirements.txt": {
+    "mtime": 1796011681.7396705,
+    "seen": 1796011917.5876133,
+    "ast_hash": "c8dcb25c0bb2393992d54c49de5ca2e6",
+    "semantic_hash": "c8dcb25c0bb2393992d54c49de5ca2e6"
+  },
+  "Enterprise Hackathon Case Study - Hybrid RAG vs Graph RAG.pdf": {
+    "mtime": 1796008316.7166247,
+    "seen": 1796011917.5876153,
+    "ast_hash": "a8f3334599fd32dc5e7e2e7878fbd785",
+    "semantic_hash": "a8f3334599fd32dc5e7e2e7878fbd785"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "tenant_id": "eval-demo",
+  "practice_area": "grc",
+  "questions": [
+    {"id": "q1", "type": "single_hop", "question": "How often are privileged access reviews performed?",
+     "expected_facts": ["quarterly"], "answer_keywords": ["quarterly"]},
+    {"id": "q2", "type": "single_hop", "question": "Which control governs privileged access reviews?",
+     "expected_facts": ["AC-07"], "answer_keywords": ["AC-07"]},
+    {"id": "q3", "type": "single_hop", "question": "How long is access review evidence retained?",
+     "expected_facts": ["seven years"], "answer_keywords": ["seven"]},
+    {"id": "q4", "type": "single_hop", "question": "Which severity tiers are used for vendor risk?",
+     "expected_facts": ["high", "medium", "low"], "answer_keywords": ["high", "medium", "low"]},
+    {"id": "q5", "type": "multi_hop", "question": "Which team owns the control that governs privileged access reviews?",
+     "expected_facts": ["AC-07", "Security Team"], "answer_keywords": ["security team"]},
+    {"id": "q6", "type": "multi_hop", "question": "Which team audits the owner of the control that governs privileged access reviews?",
+     "expected_facts": ["Security Team", "Internal Audit"], "answer_keywords": ["internal audit"]}
+  ]
+}
